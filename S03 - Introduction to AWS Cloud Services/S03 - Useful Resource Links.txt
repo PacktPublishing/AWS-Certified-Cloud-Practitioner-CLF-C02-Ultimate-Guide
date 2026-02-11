@@ -1,0 +1,23 @@
+EC2 - 
+https://aws.amazon.com/ec2/
+
+Lambda - 
+https://aws.amazon.com/lambda/
+
+Amazon Elastic Kubernetes Service - 
+https://aws.amazon.com/eks/
+
+AWS Fargate - 
+https://aws.amazon.com/fargate/
+
+Amazon S3 - 
+https://aws.amazon.com/s3/
+
+Amazon Elastic File System - 
+https://aws.amazon.com/efs/
+
+Amazon Elastic Bock Store - 
+https://aws.amazon.com/ebs/
+
+Amazon S3 Glacier - 
+https://aws.amazon.com/pm/s3-glacier/
